@@ -1,0 +1,163 @@
+.orders-page {
+  min-height: 100vh;
+  background: #F0F7FF;
+}
+
+/* Nav Bar */
+.nav-bar {
+  background: #FFFFFF;
+  padding: 100rpx 32rpx 24rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2rpx solid #E2E8F0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.back-btn {
+  width: 72rpx;
+  height: 72rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.back-btn:active {
+  background: #F0F7FF;
+}
+
+.back-icon {
+  font-size: 48rpx;
+  color: #1A365D;
+}
+
+.nav-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #1A365D;
+  flex: 1;
+  text-align: center;
+}
+
+.nav-placeholder {
+  width: 72rpx;
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  gap: 16rpx;
+  margin: 32rpx 32rpx 0;
+  padding: 8rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+
+.filter-item {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx;
+  border-radius: 16rpx;
+  cursor: pointer;
+}
+
+.filter-item.active {
+  background: #4A90D9;
+}
+
+.filter-text {
+  font-size: 28rpx;
+  color: #4A5568;
+  font-weight: 500;
+}
+
+.filter-item.active .filter-text {
+  color: #FFFFFF;
+}
+
+/* Order List */
+.order-list {
+  height: calc(100vh - 280rpx);
+  padding-bottom: 168rpx;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80rpx;
+}
+
+.loading-spinner {
+  width: 80rpx;
+  height: 80rpx;
+  border: 6rpx solid #F0F7FF;
+  border-top-color: #4A90D9;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-text {
+  margin-top: 24rpx;
+  font-size: 28rpx;
+  color: #718096;
+}
+
+/* Empty State */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120rpx 40rpx;
+}
+
+.empty-icon {
+  font-size: 160rpx;
+  margin-bottom: 32rpx;
+}
+
+.empty-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #1A365D;
+  margin-bottom: 16rpx;
+}
+
+.empty-desc {
+  font-size: 28rpx;
+  color: #718096;
+  margin-bottom: 48rpx;
+}
+
+.go-exchange-btn {
+  background: linear-gradient(135deg, #4A90D9 0%, #357ABD 100%);
+  padding: 28rpx 64rpx;
+  border-radius: 56rpx;
+  box-shadow: 0 8rpx 24rpx rgba(74, 144, 217, 0.4);
+}
+
+.go-exchange-btn:active {
+  opacity: 0.9;
+  transform: scale(0.98);
+}
+
+.btn-text {
+  color: #FFFFFF;
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+/* Tab Bar Placeholder */
+.tab-bar-placeholder {
+  height: 168rpx;
+}

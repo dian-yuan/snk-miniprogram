@@ -1,0 +1,136 @@
+.order-card {
+  background: #FFFFFF;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 4rpx 24rpx rgba(0, 0, 0, 0.08);
+  border: 2rpx solid #E2E8F0;
+  margin: 0 32rpx 24rpx;
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24rpx;
+  padding-bottom: 24rpx;
+  border-bottom: 2rpx solid #E2E8F0;
+}
+
+.order-no {
+  font-size: 26rpx;
+  color: #718096;
+  font-family: monospace;
+}
+
+.order-status {
+  padding: 8rpx 24rpx;
+  border-radius: 24rpx;
+}
+
+.order-status.pending {
+  background: #FEF3C7;
+}
+
+.order-status.completed {
+  background: #C6F6D5;
+}
+
+.order-status.cancelled {
+  background: #FEE2E2;
+}
+
+.status-text {
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.order-status.pending .status-text {
+  color: #D69E2E;
+}
+
+.order-status.completed .status-text {
+  color: #38A169;
+}
+
+.order-status.cancelled .status-text {
+  color: #E53E3E;
+}
+
+.order-card-body {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.product-image {
+  width: 120rpx;
+  height: 120rpx;
+  background: #F0F7FF;
+  border-radius: 16rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.image-placeholder {
+  font-size: 56rpx;
+}
+
+.order-info {
+  flex: 1;
+}
+
+.product-name {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1A365D;
+  margin-bottom: 8rpx;
+}
+
+.order-time {
+  font-size: 24rpx;
+  color: #718096;
+}
+
+.order-points {
+  text-align: right;
+}
+
+.points-value {
+  font-size: 40rpx;
+  font-weight: 800;
+  color: #E53E3E;
+  display: block;
+}
+
+.points-label {
+  font-size: 22rpx;
+  color: #718096;
+}
+
+.order-card-footer {
+  margin-top: 24rpx;
+  padding-top: 24rpx;
+  border-top: 2rpx dashed #E2E8F0;
+}
+
+.pickup-tip {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.tip-icon {
+  font-size: 24rpx;
+}
+
+.tip-text {
+  font-size: 24rpx;
+  color: #D69E2E;
+}
+
+.verify-time {
+  font-size: 24rpx;
+  color: #718096;
+}

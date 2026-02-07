@@ -1,0 +1,10 @@
+{
+  "comment": "itemap 配置",
+  "desc": "页面 sitemap 配置",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "snk-wechat-miniprogram",
+  "version": "1.0.0",
+  "private": true,
+  "description": "圣诺康-新特药会员积分小程序",
+  "templateInfo": {
+    "name": "taro-template",
+    "typescript": true,
+    "css": "scss"
+  },
+  "scripts": {
+    "dev:weapp": "taro build --type weapp --watch",
+    "build:weapp": "taro build --type weapp",
+    "dev:h5": "taro build --type h5 --watch",
+    "build:h5": "taro build --type h5"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "Android >= 5.0",
+    "iOS >= 8.0"
+  ],
+  "dependencies": {
+    "@babel/runtime": "^7.21.0",
+    "@tarojs/components": "3.6.19",
+    "@tarojs/helper": "3.6.19",
+    "@tarojs/runtime": "3.6.19",
+    "@tarojs/taro": "3.6.19",
+    "@tarojs/taro-weapp": "3.6.19",
+    "@supabase/supabase-js": "^2.39.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.15.0",
+    "@types/react": "^18.2.0",
+    "@typescript-eslint/eslint-plugin": "^5.59.0",
+    "@typescript-eslint/parser": "^5.59.0",
+    "autoprefixer": "^10.4.14",
+    "cssnano": "^6.0.0",
+    "eslint": "^8.38.0",
+    "eslint-config-taro": "3.6.19",
+    "postcss": "^8.4.21",
+    "style-loader": "^3.3.2",
+    "stylus": "^0.59.0",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5.0.4",
+    "webpack": "^5.79.0"
+  }
+}
